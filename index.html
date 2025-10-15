@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscador</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 Buscador de Palabras</h1>
+
+    <textarea id="inputText" placeholder="Escribe o pega tu texto aquí..."></textarea>
+
+    <div class="search-area">
+      <input type="text" id="searchWord" placeholder="Palabra a buscar..." />
+      <button id="btnSearch">Buscar</button>
+    </div>
+
+    <div id="resultContainer">
+      <p id="count"></p>
+      <div id="highlightedText"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
